@@ -1,1 +1,2 @@
-"Laura Riley" 
+Laura Riley
+rileylau@oregonstate.edu
